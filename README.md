@@ -40,10 +40,13 @@ We have a few Codachi-inspired pet designs for Codex and ChatGPT in `media/dot/`
 
 ![Codachi-inspired bird pet preview](media/dot/bird-preview.gif)
 
+![Stormwing pet preview](media/dot/stormwing-preview.gif)
+
 The GIFs above are previews. Use the original transparent PNG sprite sheets in `media/dot/` to set up your pet:
 
 - Blue monster: `m1d1-dot-sprites.png`
 - Bird: `m51d-dot-sprites.png`
+- [Stormwing](media/dot/stormwing-dot-sprites.png): an electric-blue, black, and white bird with nine animation states and sixteen look directions.
 
 To use a design, download its PNG and provide it to your custom-pet setup workflow. In the ChatGPT desktop app, start from **Settings > Pets > Create pet** and provide the sprite sheet with a request such as:
 
@@ -51,7 +54,7 @@ To use a design, download its PNG and provide it to your custom-pet setup workfl
 
 Once setup finishes, return to **Settings > Pets**, select **Refresh**, and choose your pet. Enter `/pet` to show it.
 
-Both supplied sheets are 1536 × 2288 pixels. The documented web **Upload pet** format is 1536 × 1872, so these originals need format adaptation before that upload workflow; direct import of these sheets has not been verified.
+All supplied sheets are 1536 × 2288 pixels. The documented web **Upload pet** format is 1536 × 1872, so these originals need format adaptation before that upload workflow. Stormwing has been validated, created, and selected through the ChatGPT Pets workflow; direct web upload has not been verified.
 
 In Codex CLI, use `/pets` to choose a compatible installed pet in a supported terminal.
 
